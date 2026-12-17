@@ -6,6 +6,10 @@ Enlace: https://franciscocamellon.github.io/portfolio/
 
 ## Cómo trabajo en este repositorio
 
-- `main` es lo que está publicado.
-- Cada cambio se hace en una rama (`feature/...` o `fix/...`) y se une a `main` cuando funciona.
-- Cada versión publicada lleva una etiqueta (`v1.0.0`).
+Sigo Git Flow:
+
+- `main`: lo que está publicado. Cada versión lleva una etiqueta (`v1.0.0`).
+- `develop`: lo terminado que saldrá en la próxima versión.
+- `feature/...`: una novedad. Sale de `develop` y vuelve a `develop`.
+- `release/...`: prepara una versión. Sale de `develop` y va a `main` y a `develop`.
+- `hotfix/...`: arregla algo publicado. Sale de `main` y va a `main` y a `develop`.
