@@ -1,0 +1,5 @@
+# Cosas que Git no debe guardar
+.vscode/
+Thumbs.db
+.DS_Store
+notas-privadas.txt
