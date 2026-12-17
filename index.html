@@ -16,8 +16,94 @@
   </header>
 
   <main>
-    <h1>Hola, soy Francisco Alves Camello</h1>
-    <p>Estudio 1.º de DAM. Aquí enseño lo que voy construyendo.</p>
+    <section class="portada">
+      <img src="img/avatar.svg" alt="Iniciales de Francisco Alves Camello" width="160" height="160">
+      <div>
+        <h1>Hola, soy Francisco Alves Camello</h1>
+        <p>Estudio 1.º de DAM. Aquí enseño lo que voy construyendo.</p>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="rejilla">
+        <article class="tarjeta">
+          <h3>Catálogo en XML</h3>
+          <p>Libros y películas con una estructura bien formada.</p>
+          <p class="etiqueta">XML</p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Academia Joystick</h3>
+          <p>Trabajo en grupo: dos páginas con tabla de horarios y formulario.</p>
+          <p class="etiqueta">HTML y CSS</p>
+          <a href="https://github.com/franciscocamellon/academia-joystick">Ver código</a>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Este portfolio</h3>
+          <p>Web hecha paso a paso, con una rama para cada cambio.</p>
+          <p class="etiqueta">Git y GitHub Pages</p>
+          <a href="https://github.com/franciscocamellon/portfolio">Ver código</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="tecnologias">
+      <h2>Tecnologías</h2>
+      <table>
+        <caption>Con qué he trabajado hasta ahora</caption>
+        <thead>
+          <tr>
+            <th scope="col">Tecnología</th>
+            <th scope="col">Nivel</th>
+            <th scope="col">Dónde la he usado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">XML</th>
+            <td>Medio</td>
+            <td>Catálogo</td>
+          </tr>
+          <tr>
+            <th scope="row">HTML y CSS</th>
+            <td>Medio</td>
+            <td>Academia Joystick</td>
+          </tr>
+          <tr>
+            <th scope="row">Git</th>
+            <td>Inicial</td>
+            <td>Este portfolio</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form action="gracias.html" method="get">
+        <fieldset>
+          <legend>Escríbeme (formulario de demostración)</legend>
+
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+
+          <label for="correo">Correo</label>
+          <input type="email" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+
+          <label for="motivo">Motivo</label>
+          <select id="motivo" name="motivo">
+            <option value="practicas">Prácticas</option>
+            <option value="proyecto">Un proyecto en común</option>
+            <option value="otro">Otro</option>
+          </select>
+
+          <button type="submit">Enviar</button>
+        </fieldset>
+      </form>
+      <p>Este formulario no guarda nada: usa datos inventados. Para contactar de verdad, busca mi GitHub en el pie.</p>
+    </section>
   </main>
 
   <footer>
