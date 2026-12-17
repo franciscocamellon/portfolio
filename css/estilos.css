@@ -1,0 +1,122 @@
+/* ===== Paso 5: lo escribimos en clase ===== */
+
+:root {
+  --principal: #1f5c4a;
+  --suave: #e8f1ed;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  line-height: 1.6;
+  color: #1c2622;
+}
+
+a { color: var(--principal); }
+
+.cabecera {
+  padding: 1rem 5vw;
+  color: white;
+  background-color: var(--principal);
+}
+
+.cabecera a { color: white; }
+
+.tarjeta {
+  padding: 1.5rem;
+  border: 1px solid #c4d3cc;
+  border-radius: 12px;
+}
+
+.tarjeta:hover { border-color: var(--principal); }
+
+/* ===== Paso 5: copiado de piezas/paso-5-resto.css ===== */
+
+h1, h2, h3 { line-height: 1.2; }
+h1 { margin: 0; font-size: 3rem; }
+h2 { margin-top: 0; font-size: 2rem; }
+h3 { margin-top: 0; font-size: 1.3rem; }
+p { max-width: 60ch; }
+
+section { padding: 3rem 5vw; }
+
+.marca {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a { margin-right: 1rem; }
+
+.portada {
+  color: white;
+  background-color: var(--principal);
+}
+
+.portada p { font-size: 1.2rem; }
+
+.etiqueta {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--principal);
+}
+
+#tecnologias { background-color: var(--suave); }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.75rem;
+  border: 1px solid #c4d3cc;
+  text-align: left;
+}
+
+form { max-width: 500px; }
+
+fieldset {
+  padding: 1.5rem;
+  border: 1px solid #c4d3cc;
+  border-radius: 12px;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #7d8f87;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background-color: var(--principal);
+  cursor: pointer;
+}
+
+footer {
+  padding: 1.5rem 5vw;
+  background-color: var(--suave);
+}
